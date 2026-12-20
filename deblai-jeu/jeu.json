@@ -1,0 +1,14 @@
+{
+ "nom": "Déblai",
+ "date": "2026-12-20",
+ "lien": "/deblai/",
+ "image": "image.jpg",
+ "joueurs": "1-4",
+ "support": { "en": "PC only", "fr": "PC seulement", "es": "solo PC", "de": "nur PC" },
+ "texte": {
+  "en": "Dig, pour, get stuck in the mud and winch yourself out. A construction site with real dirt and water physics.",
+  "fr": "Creuse, verse, embourbe-toi et sors-toi de là au treuil. Un chantier avec une vraie physique de terre et d’eau.",
+  "es": "Cava, vierte, quédate atascado en el barro y sal con el cabrestante. Una obra con física real de tierra y agua.",
+  "de": "Graben, kippen, im Schlamm stecken bleiben und mit der Seilwinde wieder raus. Eine Baustelle mit echter Erd- und Wasserphysik."
+ }
+}

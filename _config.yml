@@ -1,0 +1,4 @@
+url: https://klwstud-dev.github.io
+exclude: [README.md]
+# dossiers utilisés par certains moteurs, que GitHub ignorerait sinon
+include: [_framework, _app, _next, _astro]
